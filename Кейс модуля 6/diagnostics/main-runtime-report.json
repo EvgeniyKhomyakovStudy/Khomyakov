@@ -1,0 +1,87 @@
+{
+  "python": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+  "prefix": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender",
+  "conda_default_env": "movie-recommender",
+  "python_bits": 64,
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "implicit": "0.7.3",
+    "lightfm": "1.17",
+    "threadpoolctl": "3.8.0"
+  },
+  "probes": {
+    "without_conda_activation": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "threadpool"
+      ],
+      "return_code": 2,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=None\nCONDA_DEFAULT_ENV=None\nCONDA_SHLVL=None\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nPYTHON_EXCEPTION: OSError: [WinError -1066598273] Windows Error 0xc06d007f\n",
+      "stderr": "Windows fatal exception: code 0xc06d007f\n\nCurrent thread 0x00006864 (most recent call first):\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 890 in get_num_threads\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 283 in num_threads\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 265 in info\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1348 in <listcomp>\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1347 in info\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1029 in threadpool_info\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 58 in worker\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 175 in main\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 224 in <module>\nTraceback (most recent call last):\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py\", line 58, in worker\n    pools = threadpoolctl.threadpool_info()\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1029, in threadpool_info\n    return ThreadpoolController().info(debugging_info)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1347, in info\n    return [\n           ^\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 1348, in <listcomp>\n    lib_controller.info(debugging_info=debugging_info)\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 265, in info\n    \"num_threads\": self.num_threads,\n                   ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 283, in num_threads\n    return self.get_num_threads()\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\threadpoolctl.py\", line 890, in get_num_threads\n    return get_func()\n           ^^^^^^^^^^\nOSError: [WinError -1066598273] Windows Error 0xc06d007f\n"
+    },
+    "implicit": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "implicit"
+      ],
+      "return_code": 0,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_DEFAULT_ENV=movie-recommender\nCONDA_SHLVL=1\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nthreadpools=[{\"filepath\": \"C:\\\\Users\\\\Elizar\\\\.conda\\\\envs\\\\movie-recommender\\\\Library\\\\bin\\\\mkl_rt.3.dll\", \"internal_api\": \"mkl\", \"num_threads\": 1, \"prefix\": \"mkl_rt\", \"threading_layer\": \"intel\", \"user_api\": \"blas\", \"version\": \"2026.2-Product\"}]\nmatrix_shape=(5, 7) nnz=12\nSTAGE: model_creation\nmodel=implicit.cpu.als.AlternatingLeastSquares; device=CPU; num_threads=1\nSTAGE: fit\nuser_factors_shape=(5, 4); item_factors_shape=(7, 4)\nSTAGE: recommend\nrecommended_item_ids=[5, 2, 6]; scores=[0.10188883543014526, 0.003269180655479431, 0.0]\nSTAGE: success\n",
+      "stderr": ""
+    },
+    "lightfm": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "lightfm"
+      ],
+      "return_code": 3221225477,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_DEFAULT_ENV=movie-recommender\nCONDA_SHLVL=1\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nthreadpools=[{\"filepath\": \"C:\\\\Users\\\\Elizar\\\\.conda\\\\envs\\\\movie-recommender\\\\Library\\\\bin\\\\mkl_rt.3.dll\", \"internal_api\": \"mkl\", \"num_threads\": 1, \"prefix\": \"mkl_rt\", \"threading_layer\": \"intel\", \"user_api\": \"blas\", \"version\": \"2026.2-Product\"}]\nmatrix_shape=(5, 7) nnz=12\nSTAGE: features_and_model_creation\nwarp_matrix_shape=(20, 100); nnz=160; feature_shape=(100, 105)\nmodel=lightfm.lightfm.LightFM; loss=warp; num_threads=1\nSTAGE: fit\n",
+      "stderr": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\_lightfm_fast.py:9: UserWarning: LightFM was compiled without OpenMP support. Only a single thread will be used.\n  warnings.warn(\nWindows fatal exception: access violation\n\nCurrent thread 0x00003824 (most recent call first):\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 696 in _run_epoch\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 655 in fit_partial\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 550 in fit\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 121 in worker\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 175 in main\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 224 in <module>\n"
+    },
+    "lightfm_warp_no_features": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "lightfm-no-features"
+      ],
+      "return_code": 3221225477,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_DEFAULT_ENV=movie-recommender\nCONDA_SHLVL=1\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nthreadpools=[{\"filepath\": \"C:\\\\Users\\\\Elizar\\\\.conda\\\\envs\\\\movie-recommender\\\\Library\\\\bin\\\\mkl_rt.3.dll\", \"internal_api\": \"mkl\", \"num_threads\": 1, \"prefix\": \"mkl_rt\", \"threading_layer\": \"intel\", \"user_api\": \"blas\", \"version\": \"2026.2-Product\"}]\nmatrix_shape=(5, 7) nnz=12\nSTAGE: features_and_model_creation\nwarp_matrix_shape=(20, 100); nnz=160; feature_shape=(100, 105)\nmodel=lightfm.lightfm.LightFM; loss=warp; num_threads=1\nSTAGE: fit\n",
+      "stderr": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\_lightfm_fast.py:9: UserWarning: LightFM was compiled without OpenMP support. Only a single thread will be used.\n  warnings.warn(\nWindows fatal exception: access violation\n\nCurrent thread 0x000058d4 (most recent call first):\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 696 in _run_epoch\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 655 in fit_partial\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 550 in fit\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 121 in worker\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 175 in main\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 224 in <module>\n"
+    },
+    "lightfm_logistic_control": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "lightfm-logistic"
+      ],
+      "return_code": 0,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_DEFAULT_ENV=movie-recommender\nCONDA_SHLVL=1\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nthreadpools=[{\"filepath\": \"C:\\\\Users\\\\Elizar\\\\.conda\\\\envs\\\\movie-recommender\\\\Library\\\\bin\\\\mkl_rt.3.dll\", \"internal_api\": \"mkl\", \"num_threads\": 1, \"prefix\": \"mkl_rt\", \"threading_layer\": \"intel\", \"user_api\": \"blas\", \"version\": \"2026.2-Product\"}]\nmatrix_shape=(5, 7) nnz=12\nSTAGE: features_and_model_creation\nwarp_matrix_shape=(20, 100); nnz=160; feature_shape=(100, 105)\nmodel=lightfm.lightfm.LightFM; loss=logistic; num_threads=1\nSTAGE: fit\nembedding_shape=(100, 4)\nSTAGE: predict\nprediction_count=100; top_item_ids=[0, 61, 39]; top_scores=[0.5363543033599854, 0.5360097289085388, 0.511057436466217]\nSTAGE: success\n",
+      "stderr": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\_lightfm_fast.py:9: UserWarning: LightFM was compiled without OpenMP support. Only a single thread will be used.\n  warnings.warn(\n"
+    },
+    "lightfm_warp_max_sampled_1": {
+      "command": [
+        "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe",
+        "C:\\Users\\Elizar\\Documents\\ChatGPT\\Женя\\diagnostics\\diagnose_native_models.py",
+        "--worker",
+        "lightfm-warp-ms1"
+      ],
+      "return_code": 3221225477,
+      "stdout": "STAGE: environment\npython=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\python.exe\nprefix=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_PREFIX=C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\nCONDA_DEFAULT_ENV=movie-recommender\nCONDA_SHLVL=1\nSTAGE: imports\nversions={\"implicit\": \"0.7.3\", \"lightfm\": \"1.17\", \"numpy\": \"1.26.4\", \"scikit-learn\": \"1.9.1\", \"scipy\": \"1.17.1\", \"threadpoolctl\": \"3.8.0\"}\nthreadpools=[{\"filepath\": \"C:\\\\Users\\\\Elizar\\\\.conda\\\\envs\\\\movie-recommender\\\\Library\\\\bin\\\\mkl_rt.3.dll\", \"internal_api\": \"mkl\", \"num_threads\": 1, \"prefix\": \"mkl_rt\", \"threading_layer\": \"intel\", \"user_api\": \"blas\", \"version\": \"2026.2-Product\"}]\nmatrix_shape=(5, 7) nnz=12\nSTAGE: features_and_model_creation\nwarp_matrix_shape=(20, 100); nnz=160; feature_shape=(100, 105)\nmodel=lightfm.lightfm.LightFM; loss=warp; num_threads=1\nSTAGE: fit\n",
+      "stderr": "C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\_lightfm_fast.py:9: UserWarning: LightFM was compiled without OpenMP support. Only a single thread will be used.\n  warnings.warn(\nWindows fatal exception: access violation\n\nCurrent thread 0x00005c74 (most recent call first):\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 696 in _run_epoch\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 655 in fit_partial\n  File \"C:\\Users\\Elizar\\.conda\\envs\\movie-recommender\\Lib\\site-packages\\lightfm\\lightfm.py\", line 550 in fit\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 121 in worker\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 175 in main\n  File \"C:\\Users\\Elizar\\Documents\\ChatGPT\\\\u0416\\u0435\\u043d\\u044f\\diagnostics\\diagnose_native_models.py\", line 224 in <module>\n"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "dataset": "MovieLens Latest Small",
+  "dataset_fingerprint": "8c337ea12fa9307af9e6c5faf16b5d85d31ec5130f0232c6b094ea85196c234c",
+  "split_parameters": {
+    "strategy": "per-user chronological split",
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "timestamp_column": "timestamp (Unix seconds, UTC)",
+    "tie_breakers": [
+      "movieId"
+    ],
+    "ratings_sha256": "8c337ea12fa9307af9e6c5faf16b5d85d31ec5130f0232c6b094ea85196c234c",
+    "row_counts": {
+      "train": 70312,
+      "test": 15422,
+      "validation": 15102
+    }
+  },
+  "model": "LightFM Logistic",
+  "parameters": {
+    "loss": "logistic",
+    "no_components": 32,
+    "learning_rate": 0.05,
+    "item_alpha": 0.0,
+    "user_alpha": 0.0,
+    "epochs": 20,
+    "num_threads": 1,
+    "random_state": 42
+  },
+  "training_info": {
+    "trained_at_utc": "2026-12-07T09:26:32.772060+00:00",
+    "training_time_seconds": 3.3664963000046555,
+    "peak_rss_mb": 277.921875,
+    "parameters": {
+      "loss": "logistic",
+      "no_components": 32,
+      "learning_rate": 0.05,
+      "item_alpha": 0.0,
+      "user_alpha": 0.0,
+      "epochs": 20,
+      "num_threads": 1,
+      "random_state": 42
+    }
+  }
+}

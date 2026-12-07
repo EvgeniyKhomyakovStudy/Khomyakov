@@ -1,0 +1,12 @@
+pandas==3.0.6
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.1
+lightfm==1.17
+implicit==0.7.3
+streamlit==1.67.0
+plotly==7.2.0
+psutil==7.2.2
+pytest==9.2.0
+joblib==1.6.0
+threadpoolctl==3.8.0

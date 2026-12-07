@@ -1,0 +1,451 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.45
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'description-file' in 'metadata' (setup.cfg), please use the underscore name 'description_file' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'description-file' will not be supported in future
+        versions. Please use the underscore name 'description_file' instead.
+
+
+        Available configuration options are listed in:
+        https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://github.com/pypa/setuptools/discussions/5011 for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\_distutils\dist.py:318: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'description-file' in 'metadata' (setup.cfg), please use the underscore name 'description_file' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'description-file' will not be supported in future
+        versions. Please use the underscore name 'description_file' instead.
+        (Affected: lightfm).
+
+        Available configuration options are listed in:
+        https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://github.com/pypa/setuptools/discussions/5011 for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  self._finalize_license_expression()
+Compiling without OpenMP support.
+running cythonize
+warning: lightfm\_lightfm_fast_no_openmp.pyx:114:74: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+warning: lightfm\_lightfm_fast_no_openmp.pyx:125:65: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+warning: lightfm\_lightfm_fast_no_openmp.pyx:135:65: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:287:0: Exception check on 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:454:0: Exception check on 'update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:537:0: Exception check on 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:652:0: Exception check on 'regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:678:0: Exception check on 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:274:42: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:275:39: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:302:40: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:303:37: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:476:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:477:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:479:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:480:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:562:59: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:563:56: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:565:59: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:566:56: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:568:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:569:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:688:18: Exception check after calling 'regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:732:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:739:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:760:18: Exception check after calling 'update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:772:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:836:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:843:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:863:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:887:31: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:902:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:961:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:969:48: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:970:45: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:982:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1005:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1022:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1045:31: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1060:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1129:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1136:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1143:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1158:23: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1172:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1209:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1216:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1266:55: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1267:52: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1273:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1287:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1306:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1338:43: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_no_openmp.pyx:1339:40: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+warning: lightfm\_lightfm_fast_openmp.pyx:120:74: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+warning: lightfm\_lightfm_fast_openmp.pyx:131:65: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+warning: lightfm\_lightfm_fast_openmp.pyx:141:65: The keyword 'nogil' should appear at the end of the function signature line. Placing it before 'except' or 'noexcept' will be disallowed in a future version of Cython.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:293:0: Exception check on 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:460:0: Exception check on 'update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:543:0: Exception check on 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:658:0: Exception check on 'regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:684:0: Exception check on 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:280:42: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:281:39: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:308:40: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:309:37: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:482:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:483:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:485:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:486:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:568:59: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:569:56: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:571:59: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:572:56: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:574:50: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:575:47: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:694:18: Exception check after calling 'regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:738:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:745:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:766:18: Exception check after calling 'update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:778:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:842:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:849:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:869:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:893:31: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:908:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:967:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:975:48: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:976:45: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:988:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1011:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1028:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1051:31: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1066:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1135:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1142:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1149:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1164:23: Exception check after calling 'warp_update' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'warp_update' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'warp_update' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1178:33: Exception check after calling 'locked_regularize' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'locked_regularize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'locked_regularize' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1215:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1222:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1272:55: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1273:52: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1279:34: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1293:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1312:38: Exception check after calling 'compute_representation' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'compute_representation' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'compute_representation' to allow an error code to be returned.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1344:43: Exception check after calling 'get_row_start' will always require the GIL to be acquired. Declare 'get_row_start' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+performance hint: lightfm\_lightfm_fast_openmp.pyx:1345:40: Exception check after calling 'get_row_end' will always require the GIL to be acquired. Declare 'get_row_end' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+Compiling lightfm/_lightfm_fast_no_openmp.pyx because it changed.
+Compiling lightfm/_lightfm_fast_openmp.pyx because it changed.
+[1/2] Cythonizing lightfm/_lightfm_fast_no_openmp.pyx
+[2/2] Cythonizing lightfm/_lightfm_fast_openmp.pyx
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'description-file' in 'metadata' (setup.cfg), please use the underscore name 'description_file' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'description-file' will not be supported in future
+        versions. Please use the underscore name 'description_file' instead.
+
+
+        Available configuration options are listed in:
+        https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://github.com/pypa/setuptools/discussions/5011 for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\_distutils\dist.py:318: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'description-file' in 'metadata' (setup.cfg), please use the underscore name 'description_file' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'description-file' will not be supported in future
+        versions. Please use the underscore name 'description_file' instead.
+        (Affected: lightfm).
+
+        Available configuration options are listed in:
+        https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://github.com/pypa/setuptools/discussions/5011 for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+C:\Users\Elizar\.conda\envs\movie-recommender\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  self._finalize_license_expression()
+Compiling without OpenMP support.
+running build_ext
+building 'lightfm._lightfm_fast_no_openmp' extension
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -IC:\Users\Elizar\.conda\envs\movie-recommender\include -IC:\Users\Elizar\.conda\envs\movie-recommender\Include "-IC:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include" "-IC:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" "-IC:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include" "-IC:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" /Tclightfm/_lightfm_fast_no_openmp.c /Fobuild\temp.win-amd64-cpython-311\Release\lightfm\_lightfm_fast_no_openmp.obj
+_lightfm_fast_no_openmp.c
+lightfm/_lightfm_fast_no_openmp.c(17856): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19377): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19612): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19821): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19852): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19862): warning C4244: -=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19872): warning C4244: *=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19945): warning C4244: -=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19955): warning C4244: +=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(19965): warning C4244: *=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20097): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20140): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20151): warning C4244: -=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20162): warning C4244: *=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20237): warning C4244: -=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20248): warning C4244: +=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20259): warning C4244: *=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20757): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20766): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20801): warning C4244: /=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20812): warning C4244: /=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20848): warning C4244: /=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(20859): warning C4244: /=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(21199): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(21863): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(22698): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(22925): warning C4244: =: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(23649): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(23890): warning C4244: функция: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(24213): warning C4244: =: преобразование "Py_ssize_t" в "int", возможна потеря данных
+lightfm/_lightfm_fast_no_openmp.c(25323): warning C4244: +=: преобразование "double" в "__pyx_t_7lightfm_23_lightfm_fast_no_openmp_flt", возможна потеря данных
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x64\link.exe" /nologo /INCREMENTAL:NO /LTCG /DLL /MANIFEST:EMBED,ID=2 /MANIFESTUAC:NO /LIBPATH:C:\Users\Elizar\.conda\envs\movie-recommender\libs /LIBPATH:C:\Users\Elizar\.conda\envs\movie-recommender /LIBPATH:C:\Users\Elizar\.conda\envs\movie-recommender\PCbuild\amd64 "/LIBPATH:C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64" "/LIBPATH:C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64" /EXPORT:PyInit__lightfm_fast_no_openmp build\temp.win-amd64-cpython-311\Release\lightfm\_lightfm_fast_no_openmp.obj /OUT:build\lib.win-amd64-cpython-311\lightfm\_lightfm_fast_no_openmp.cp311-win_amd64.pyd /IMPLIB:build\temp.win-amd64-cpython-311\Release\lightfm\_lightfm_fast_no_openmp.cp311-win_amd64.lib
+   Создается библиотека build\temp.win-amd64-cpython-311\Release\lightfm\_lightfm_fast_no_openmp.cp311-win_amd64.lib и объект build\temp.win-amd64-cpython-311\Release\lightfm\_lightfm_fast_no_openmp.cp311-win_amd64.exp
+Создание кода
+Создание кода завершено
+copying build\lib.win-amd64-cpython-311\lightfm\_lightfm_fast_no_openmp.cp311-win_amd64.pyd -> lightfm
